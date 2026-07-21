@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  scrollbar-width: thin;
+}
+
+body {
+  background-color: #F6F7F9;
+  color: #101828;
+}
+
+/* Visible keyboard focus, kept consistent across interactive elements */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #1D4E89;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Route line signature element: a small dotted path between two nodes,
+   used wherever an origin -> destination pair appears (table rows, detail page). */
+.route-line {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.route-line .node {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: currentColor;
+  flex-shrink: 0;
+}
+.route-line .path {
+  flex: 1;
+  height: 0;
+  border-top: 1.5px dashed currentColor;
+  opacity: 0.45;
+  min-width: 16px;
+}
