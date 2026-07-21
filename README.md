@@ -48,7 +48,7 @@ Status enum values (existing): `PENDING`, `PICKED_UP`, `IN_TRANSIT`, `OUT_FOR_DE
 
 ### Approximate time taken
 
-- Development + testing: ~6-10 hours (approximate)
+- Development + testing: ~5 hours
 
 ### Package / ZIP
 
